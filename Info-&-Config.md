@@ -21,8 +21,10 @@ config.json will be generated on first run.
 | reset | reset options to default | maybe
 ## POI
 Command: `/poi <poi name>  
-POI names are tab-completable  
-However, a tag can be inputed (for example: 'Citadel') and it would return multiple results  
+Useful for finding out bounty locations without searching through the advancements page.
+POI names are tab-completable 
+However, a tag can be used instead (ex: 'citadel')
+and it would return multiple results (ex: 'Whitecliffe Citadel', 'Weathered Citadel')
 ## leftClickCompass
 Left click a compass to show coordinates to where the compass is pointing to.  
 Coordinates may not update unless you left-click a few times. 
