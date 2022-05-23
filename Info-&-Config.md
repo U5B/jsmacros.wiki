@@ -4,7 +4,7 @@ Each script should be run as a service. The service menu can be accessed by open
 # Configuration
 ## GlowHealth
 Command: `/glowhealth <preset>`  
-Allows use of presets for different amounts of glow.
+Presets for depth checks and more.
 config.json will be generated on first run.
 | Presets | Description | Through Walls |
 | --- | --- | --- |
@@ -22,14 +22,14 @@ config.json will be generated on first run.
 ## POI
 Command: `/poi <poi name>  
 Useful for finding out bounty locations without searching through the advancements page.  
-POI names are tab-completable 
-However, a tag can be used instead (ex: 'citadel')
-and it would return multiple results (ex: 'Whitecliffe Citadel', 'Weathered Citadel')
-## leftClickCompass
+* POI names are tab-completable 
+* However, a tag can be used instead (ex: 'citadel')
+  and it would return multiple results (ex: 'Whitecliffe Citadel', 'Weathered Citadel')
+## Compass
 Left click a compass to show coordinates to where the compass is pointing to.  
-Coordinates may not update unless you left-click a few times. 
+* Coordinates may not update unless you left-click twice
 
 # TODO
-Add whitelist command to GlowHealth (can set custom whitelist in config.json).
-Add /compass command to leftClickCompass to input coordinates.
-Create a script for quests, enchantments and town descriptions. 
+* Add whitelist command to GlowHealth (can set custom whitelist in config.json).  
+* Add /compass command to Compass to input coordinates.  
+* Create a script for quests, enchantments and town descriptions.  
