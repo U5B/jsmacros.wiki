@@ -21,7 +21,7 @@ config.json will be generated on first run.
 | reset | reset options to default | maybe
 ## POI
 Command: `/poi <poi name>  
-Useful for finding out bounty locations without searching through the advancements page.
+Useful for finding out bounty locations without searching through the advancements page.  
 POI names are tab-completable 
 However, a tag can be used instead (ex: 'citadel')
 and it would return multiple results (ex: 'Whitecliffe Citadel', 'Weathered Citadel')
