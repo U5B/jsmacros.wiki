@@ -8,7 +8,8 @@ https://fabricmc.net/wiki/player:tutorials:install_mcl:windows
 https://github.com/wagyourtail/JsMacros/releases/  
 ### Step 2: Download compiled.zip from here.  
 https://github.com/U5B/jsmacros/releases/  
-### Step 3: Extract zip to `/<your minecraft directory>/config/JsMacros/Macros/`
+You can also download the entire repo and just use the build directory.
+### Step 3: Extract contents of zip to `/<your minecraft directory>/config/JsMacros/Macros/`
 ### Step 4: Boot up Minecraft and login to your favorite Minecraft server.
 ### Step 5: Press 'K' (by default) to open the JsMacros menu.
 If you have a conflicting keybind, change it in the controls menu.
