@@ -32,3 +32,5 @@ Left click a compass to show coordinates to where the compass is pointing to.
 * Add whitelist command to GlowHealth (can set custom whitelist in config.json).  
 * Add /compass command to Compass to input coordinates.  
 * Create a script for quests, enchantments and town descriptions.  
+* Create a script for Monumenta ~~StonkCo~~ Market calculations.
+* Add keybinds/command toggles to scripts.
