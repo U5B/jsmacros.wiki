@@ -8,17 +8,16 @@ Presets for depth checks and more.
 config.json will be generated on first run.
 | Presets | Description | Through Walls |
 | --- | --- | --- |
-| espBlatant | players' health can be seen through walls | yes
 | espGlowing | only players' health with glowing can be seen through walls | yes (for glow)
 | espLegit | players' health can be seen through walls | no
 | persistBlatant | one player's health, but trackable through walls | yes
 | persistGlowing | one glowing player's health that is trackable through walls | yes (for glow)
 | persistLegit | one player's health | no
-| raytraceBlatant | aim at a player to view their health | yes
 | raytraceGlowing | aim at a glowing player to view their health | yes (for glow)
 | raytraceLegit | aim is required to view their health | no
 | custom | use options in `./config.json` | maybe
-| reset | reset options to default | maybe
+| reset | reset options to default | no
+  
 ## POI
 Command: `/poi <poi name>  
 Useful for finding out bounty locations without searching through the advancements page.  
