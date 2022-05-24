@@ -10,12 +10,21 @@ https://github.com/wagyourtail/JsMacros/releases/
 https://github.com/U5B/jsmacros/releases/  
 You can also download the entire repo and just use the build directory.
 ### Step 3: Extract contents of zip to `/<your minecraft directory>/config/JsMacros/Macros/`
+![Image](https://g.usbwire.net/i/🧱usb-329..png)
 ### Step 4: Boot up Minecraft and login to your favorite Minecraft server.
+![Image](https://g.usbwire.net/i/📫usb-330..png)
 ### Step 5: Press 'K' (by default) to open the JsMacros menu.
+![Image](https://user-images.githubusercontent.com/56985400/169918788-b2510195-8021-45c8-a365-d11f2e0ca922.png)
 If you have a conflicting keybind, change it in the controls menu.
 ### Step 6: Navigate to the services menu in the bottom left.
-### Step 7: Add a service pointing to the script you want that you just extracted.
+![Image](https://user-images.githubusercontent.com/56985400/169919328-c0afb49c-4378-41e5-a6dd-c62edf428a71.png)
+### Step 7: Input a name for the service.
+![Image](https://user-images.githubusercontent.com/56985400/169919599-f7aaea75-935e-4ea5-b3b6-7714753b592e.png)
+### Step 8: Point the file to the service pointing to the script you want that you just extracted.
 For GlowHealth, it would be either `/build/health/glowHealth.js/` or `/health/glowHealth.js`
-For POI, it would be either `/build/poi/poi.js` or `/poi/poi.js`
-### Step 8: Enable and run the service.
-### Step 9: Profit. The script should now be running.
+For POI, it would be either `/build/poi/poi.js` or `/poi/poi.js`  
+![Image](https://g.usbwire.net/i/🐢usb-332..png)
+![Image](https://g.usbwire.net/i/🙉usb-333..png)
+### Step 9: Enable and run the service.
+![Image](https://g.usbwire.net/i/🍕usb-334..png)
+### Step 10: Profit. The script should now be running.
