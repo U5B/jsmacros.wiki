@@ -8,7 +8,7 @@ https://fabricmc.net/wiki/player:tutorials:install_mcl:windows
 https://github.com/wagyourtail/JsMacros/releases/  
 ### Step 2: Download compiled.zip from here.  
 https://github.com/U5B/jsmacros/releases/  
-You can also download the entire repo and just use the build directory.
+You can also download the entire repo and just use the build directory. However, it may have bugs or might not work at all.
 ### Step 3: Extract contents of zip to `/<your minecraft directory>/config/JsMacros/Macros/`
 ![Image](https://g.usbwire.net/i/🧱usb-329..png)
 ### Step 4: Boot up Minecraft and login to your favorite Minecraft server.
