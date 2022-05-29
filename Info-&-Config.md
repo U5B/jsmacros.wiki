@@ -2,10 +2,21 @@
 Each script should be run as a service. The service menu can be accessed by opening the JsMacros GUI (default keybind: 'K') and clicking 'Services' in the bottom-left corner.
 
 # Configuration
+Config files are located at `<minecraft directory>/config/jsMacros/config` or `<minecraft directory>/config/jsMacros/Macros/config` depending on if your scripts are located in `/Macros/` or `/Macros/build/`
+
 ## GlowHealth
-Command: `/glowhealth <preset>`  
-Presets for depth checks and more.
-config.json will be generated on first run.
+| Command | Usage | Example |
+| --- | --- | --- |
+| `/glowhealth help` | Prints usage menu |
+| `/glowhealth draw toggle <true/false>` | Toggle for the DrawHealth overlay, an alternative to glowing | `/glowhealth draw toggle true` to turn it on
+| `/glowhealth draw move <x> <y> <align>` | Move overlay. `x` and `y` is position in pixels. Align is text alignment. | `/glowhealth draw move 900 150 right` moves overlay to 900 right, 150 down with right-align text
+| `/glowhealth preset <preset>` | Set a preset for glowing, persist and raytrace only work on 1.18.2 Fabric for now | `/glowhealth preset default` |
+| `/glowhealth toggle <true/false> | Toggle entire module on and off via command | `/glowhealth toggle true` |
+| `/glowhealth whitelist <add/remove> <player> | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
+| `/glowhealth whitelist list |  list all whitelist players |
+| `/glowhealth whitelist clear | clear the whitelist |
+| `/glowhealth whitelist toggle <true/false | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
+
 | Presets | Description | Through Walls |
 | --- | --- | --- |
 | espGlowing | only players' health with glowing can be seen through walls | yes (for glow)
