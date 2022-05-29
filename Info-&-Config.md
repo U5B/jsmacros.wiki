@@ -11,11 +11,11 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | `/glowhealth draw toggle <true/false>` | Toggle for the DrawHealth overlay, an alternative to glowing | `/glowhealth draw toggle true` to turn it on
 | `/glowhealth draw move <x> <y> <align>` | Move overlay. `x` and `y` is position in pixels. Align is text alignment. | `/glowhealth draw move 900 150 right` moves overlay to 900 right, 150 down with right-align text
 | `/glowhealth preset <preset>` | Set a preset for glowing, persist and raytrace only work on 1.18.2 Fabric for now | `/glowhealth preset default` |
-| `/glowhealth toggle <true/false> | Toggle entire module on and off via command | `/glowhealth toggle true` |
-| `/glowhealth whitelist <add/remove> <player> | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
-| `/glowhealth whitelist list |  list all whitelist players |
-| `/glowhealth whitelist clear | clear the whitelist |
-| `/glowhealth whitelist toggle <true/false | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
+| `/glowhealth toggle <true/false>` | Toggle entire module on and off via command | `/glowhealth toggle true` |
+| `/glowhealth whitelist <add/remove> <player>` | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
+| `/glowhealth whitelist list` |  list all whitelist players |
+| `/glowhealth whitelist clear` | clear the whitelist |
+| `/glowhealth whitelist toggle <true/false>` | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
 
 | Presets | Description | Through Walls |
 | --- | --- | --- |
