@@ -48,10 +48,10 @@ Features the ability to right click a "StonkCalc" formatted sign to store price 
 ### The StonkCalc Sign Format
 | Line # | Example | Usage | Description 
 | --- | --- | --- | --- |
-| Line 1 | `Pineapple` | Item Name | This is used to display what item the customer is trading |
-| Line 2 | `_______________` | Spacer | 15 `_` are used as a seperator. `-` and `=` show up as spaces and will not work. |
-| Line 3 | `Buy for ##.## <currency>` | Buy Price | Format for number and currency below |
-| Line 4 | `Sell for ##.## <currency>` | Sell Price | Format for number and currency below |
+| Line 1 | `Soul` | Item Name | This is used to display what item the customer is trading |
+| Line 2 | `_______________` | Spacer | 15 `_` are used as a seperator. |
+| Line 3 | `Buy for 1.25 hxp` | Buy Price | Number follows `##.##`. Example are below. |
+| Line 4 | `Sell for 64 ccs` | Sell Price | Format for number and currency below |
 
 | Format | Description | Example |
 | --- | --- | --- |
