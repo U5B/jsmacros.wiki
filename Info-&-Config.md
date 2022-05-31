@@ -6,6 +6,9 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 
 # Scripts
 ## GlowHealth
+Make players shiny with their health color. Uses Minecraft's built-in glowing effect to display the health of players around you.  
+For those who cannot play with the glowing effect, a module to display the health of nearby players with similar functionality to the Wynn PartyFrames mod can be used instead.
+
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/glowhealth help` | Prints usage menu |
@@ -13,7 +16,7 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | `/glowhealth draw move <x> <y> <align>` | Move overlay. `x` and `y` is position in pixels. Align is text alignment. | `/glowhealth draw move 900 150 right` moves overlay to 900 right, 150 down with right-align text
 | `/glowhealth preset <preset>` | Set a preset for glowing, persist and raytrace only work on 1.18.2 Fabric for now | `/glowhealth preset default` |
 | `/glowhealth toggle <true/false>` | Toggle entire module on and off via command | `/glowhealth toggle true` |
-| `/glowhealth whitelist <add/remove> <player>` | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
+| `/glowhealth whitelist \<add/remove\> \<player\>` | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
 | `/glowhealth whitelist list` |  list all whitelist players |
 | `/glowhealth whitelist clear` | clear the whitelist |
 | `/glowhealth whitelist toggle <true/false>` | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
@@ -30,10 +33,31 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | reset | reset options to default | no
   
 ## StonkCalc
+In-game Calculator for Monumenta. For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
+Features the ability to right click a "StonkCalc" formatted sign to store price information.
+*Supports StonkCo signs out of the box*
+
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/stonk help` | Prints usage menu |
-| `/stonk calc <currency> <price> <amount> | currency is a Monumenta currency, price is price of item, amount is item amount | Example: `1 item for 69ccs` and if you buy 5 items would be `/stonk calc ccs 69 5`. |
+| `/stonk calc <currency> <price> <amount>` | currency is a Monumenta currency, price is price of item, amount is item amount | Example: `1 item for 69ccs` and if you buy 5 items would be `/stonk calc ccs 69 5`. |
+| Following commands requires a "StonkCalc" formatted sign |
+| `/stonk buy <item amount>` | Uses stored buy price with item amount | `/stonk buy 5` |
+| `/stonk sell <item amount>` | Uses stored sell price with item amount | `/stonk sell 5` |
+
+### The StonkCalc Sign Format
+| Line # | Example | Usage | Description 
+| --- | --- | --- | --- |
+| Line 1 | `Pineapple` | Item Name | This is used to display what item the customer is trading |
+| Line 2 | `_______________` | Spacer | 15 `_` are used as a seperator. `-` and `=` show up as spaces and will not work. |
+| Line 3 | `Buy for ##.## <currency>` | Buy Price | Format for number and currency below |
+| Line 4 | `Sell for ##.## <currency>` | Sell Price | Format for number and currency below |
+
+| Format | Description | Example |
+| --- | --- | --- |
+| `##.##` | Any number with a character length of 5. | `1.75`, `1` or `10.25` |
+| `<currency>` | A lowercase string with the currency used | [`cs`,`ccs`,`hcs`,`xp`,`cxp`,`hxp`] |
+
 ## POI
 Command: `/poi <poi name>`  
 Example: `/poi Whitecliffe Citadel`, `/poi citadel`  
