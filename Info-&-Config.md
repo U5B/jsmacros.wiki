@@ -33,10 +33,17 @@ For those who cannot play with the glowing effect, a module to display the healt
 | reset | reset options to default | no
   
 ## StonkCalc
-In-game Calculator for Monumenta. For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
-Features the ability to right click a "StonkCalc" formatted sign to store price information.
-*Supports StonkCo signs out of the box*
+* Do you mistrade due to calculation errors?  
+* Do you mix up the prices listed on the barrels?
 
+Introducing StonkCalc!  An easy-to-use market calculator.  
+Simply right click a supported sign to store prices. (*Supports StonkCo signs out of the box*)  
+* Buy 5 items: `/stonk buy 5`  
+* Sell 5 items: `/stonk sell 5` 
+ 
+For unsupported signs, you can manually input data with `/stonk calc`  
+More information down below.  
+For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/stonk help` | Prints usage menu |
