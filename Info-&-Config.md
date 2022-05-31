@@ -2,8 +2,9 @@
 Each script should be run as a service. The service menu can be accessed by opening the JsMacros GUI (default keybind: 'K') and clicking 'Services' in the bottom-left corner.
 
 # Configuration
-Config files are located at `<minecraft directory>/config/jsMacros/config` or `<minecraft directory>/config/jsMacros/Macros/config` depending on if your scripts are located in `/Macros/` or `/Macros/build/`
+Config files are located at `<minecraft directory>/config/jsMacros/config` or `<minecraft directory>/config/jsMacros/Macros/config` depending on if your scripts are located in `/Macros/` or `/Macros/build/`.
 
+# Scripts
 ## GlowHealth
 | Command | Usage | Example |
 | --- | --- | --- |
@@ -21,7 +22,6 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | --- | --- | --- |
 | espGlowing | only players' health with glowing can be seen through walls | yes (for glow)
 | espLegit | players' health can be seen through walls | no
-| persistBlatant | one player's health, but trackable through walls | yes
 | persistGlowing | one glowing player's health that is trackable through walls | yes (for glow)
 | persistLegit | one player's health | no
 | raytraceGlowing | aim at a glowing player to view their health | yes (for glow)
@@ -29,19 +29,27 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | custom | use options in `./config.json` | maybe
 | reset | reset options to default | no
   
+## StonkCalc
+| Command | Usage | Example |
+| --- | --- | --- |
+| `/stonk help` | Prints usage menu |
+| `/stonk calc <currency> <price> <amount> | currency is a Monumenta currency, price is price of item, amount is item amount | Example: `1 item for 69ccs` and if you buy 5 items would be `/stonk calc ccs 69 5`. |
 ## POI
-Command: `/poi <poi name>`
+Command: `/poi <poi name>`  
+Example: `/poi Whitecliffe Citadel`, `/poi citadel`  
 Useful for finding out bounty locations without searching through the advancements page.  
 * POI names are tab-completable 
-* However, a tag can be used instead (ex: 'citadel')
-  and it would return multiple results (ex: 'Whitecliffe Citadel', 'Weathered Citadel')
+* However, a tag can be used instead (ex: `citadel`)
+  and it would return multiple results (ex: `Whitecliffe Citadel`, `Weathered Citadel`)
+
 ## Compass
+Command: `/compass <x> <y> <z>`
 Left click a compass to show coordinates to where the compass is pointing to.  
 * Coordinates may not update unless you left-click twice
 
 # TODO
-* Add whitelist command to GlowHealth (can set custom whitelist in config.json).  
-* Add /compass command to Compass to input coordinates.  
+* ~~Add whitelist command to GlowHealth (can set custom whitelist in config.json).~~  
+* ~~Add /compass command to Compass to input coordinates.~~  
 * Create a script for quests, enchantments and town descriptions.  
-* Create a script for Monumenta ~~StonkCo~~ Market calculations.
+* ~~Create a script for Monumenta ~~StonkCo~~ Market calculations.~~
 * Add keybinds/command toggles to scripts.
