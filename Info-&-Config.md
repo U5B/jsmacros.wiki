@@ -30,7 +30,7 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 | reset | reset options to default | no
   
 ## POI
-Command: `/poi <poi name>  
+Command: `/poi <poi name>`
 Useful for finding out bounty locations without searching through the advancements page.  
 * POI names are tab-completable 
 * However, a tag can be used instead (ex: 'citadel')
