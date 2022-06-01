@@ -44,6 +44,7 @@ Simply right click a supported sign to store prices. (*Supports StonkCo signs ou
 For unsupported signs, you can manually input data with `/stonk calc`  
 More information down below.  
 For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
+[Showcase Video](https://youtu.be/pQzBVYwz4UA)
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/stonk help` | Prints usage menu |
