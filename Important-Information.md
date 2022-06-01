@@ -31,7 +31,7 @@ For those who cannot play with the glowing effect, a module to display the healt
 | raytraceLegit | aim is required to view their health | no | 1.18 |
 | custom | use options in `./config.json` | maybe |
 | reset | reset options to default | no |
-  
+[GlowHealth Demostration](https://www.youtube.com/watch?v=Y2q-RMoxbn4)
 ## StonkCalc
 * Do you mistrade due to calculation errors?  
 * Do you mix up the prices listed on the barrels?
@@ -44,7 +44,7 @@ Simply right click a supported sign to store prices. (*Supports StonkCo signs ou
 For unsupported signs, you can manually input data with `/stonk calc`  
 More information down below.  
 For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
-[Showcase Video](https://youtu.be/pQzBVYwz4UA)
+[StonkCalc Showcase](https://www.youtube.com/watch?v=pQzBVYwz4UA)
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/stonk help` | Prints usage menu |
