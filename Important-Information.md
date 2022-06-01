@@ -2,7 +2,7 @@
 Each script should be run as a service. The service menu can be accessed by opening the JsMacros GUI (default keybind: 'K') and clicking 'Services' in the bottom-left corner.
 
 # Configuration
-Config files are located at `<minecraft directory>/config/jsMacros/config` or `<minecraft directory>/config/jsMacros/Macros/config` depending on if your scripts are located in `/Macros/` or `/Macros/build/`.
+Config files are located at `<minecraft directory>/config/jsMacros/Macros/config`.
 
 # Scripts
 ## GlowHealth
