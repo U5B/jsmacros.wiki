@@ -7,7 +7,8 @@ Config files are located at `<minecraft directory>/config/jsMacros/config` or `<
 # Scripts
 ## GlowHealth
 Make players shiny with their health color. Uses Minecraft's built-in glowing effect to display the health of players around you.  
-For those who cannot play with the glowing effect, a module to display the health of nearby players with similar functionality to the Wynn PartyFrames mod can be used instead.
+For those who cannot play with the glowing effect, a module to display the health of nearby players with similar functionality to the Wynn PartyFrames mod can be used instead.  
+[GlowHealth Demostration](https://www.youtube.com/watch?v=Y2q-RMoxbn4)
 
 | Command | Usage | Example |
 | --- | --- | --- |
@@ -31,7 +32,7 @@ For those who cannot play with the glowing effect, a module to display the healt
 | raytraceLegit | aim is required to view their health | no | 1.18 |
 | custom | use options in `./config.json` | maybe |
 | reset | reset options to default | no |
-[GlowHealth Demostration](https://www.youtube.com/watch?v=Y2q-RMoxbn4)
+
 ## StonkCalc
 * Do you mistrade due to calculation errors?  
 * Do you mix up the prices listed on the barrels?
