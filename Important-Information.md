@@ -22,16 +22,16 @@ For those who cannot play with the glowing effect, a module to display the healt
 | `/glowhealth whitelist clear` | clear the whitelist |
 | `/glowhealth whitelist toggle <true/false>` | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
 
-| Presets | Description | Through Walls | Supported Versions |
+| Presets | Description | Through Walls |
 | --- | --- | --- | --- |
-| espGlowing | only players' health with glowing can be seen through walls | yes (for glow) | 1.16.5+ |
-| espLegit | players' health can be seen through walls | no | 1.16.5+ |
-| persistGlowing | one glowing player's health that is trackable through walls | yes (for glow) | 1.18 |
-| persistLegit | one player's health | no | 1.18 |
-| raytraceGlowing | aim at a glowing player to view their health | yes (for glow) | 1.18 |
-| raytraceLegit | aim is required to view their health | no | 1.18 |
-| custom | use options in `./config.json` | maybe |
-| reset | reset options to default | no |
+| espGlowing | only players' health with glowing can be seen through walls | yes (for glow) |
+| espLegit | players' health can be seen through walls | no |
+| persistGlowing | one glowing player's health that is trackable through walls | yes (for glow) |
+| persistLegit | one player's health | no |
+| raytraceGlowing | aim at a glowing player to view their health | yes (for glow) |
+| raytraceLegit | aim is required to view their health | no |
+| custom | use options in `./config.json` |
+| reset | reset options to default |
 
 ## StonkCalc
 * Do you mistrade due to calculation errors?  
