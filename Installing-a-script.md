@@ -18,7 +18,7 @@ You can also download the entire repo and just use the build directory. However,
 ![Image](https://user-images.githubusercontent.com/56985400/169918788-b2510195-8021-45c8-a365-d11f2e0ca922.png)
 If you have a conflicting keybind, change it in the controls menu.
 You can also access the JsMacros menu through the Mod Menu mod.
-### Step 6: Navigate to the services menu in the bottom left.
+### Step 6: Navigate to the services (or jsmacros.services) menu in the bottom left. (DO NOT CLICK RUNNING)
 ![Image](https://user-images.githubusercontent.com/56985400/169919328-c0afb49c-4378-41e5-a6dd-c62edf428a71.png)
 ### Step 7: Input a name for the service.
 ![Image](https://user-images.githubusercontent.com/56985400/169919599-f7aaea75-935e-4ea5-b3b6-7714753b592e.png)
