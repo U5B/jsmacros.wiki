@@ -85,6 +85,7 @@ Left click a compass to show coordinates to where the compass is pointing to.
 Display Monumenta custom effects on your HUD.  
 
 | Command | Usage | Example |
+| --- | --- | --- |
 | `/meffects help` | prints usage menu |
 | `/meffects move <x> <y> <align>` | x is horizontal position, y is vertical position, align is text alignment | `/meffects move 500 150 right` |
 
