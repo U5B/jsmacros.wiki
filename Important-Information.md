@@ -45,7 +45,8 @@ Simply right click a supported sign to store prices. (*Supports StonkCo signs ou
 For unsupported signs, you can manually input data with `/stonk calc`  
 More information down below.  
 For an alternative website calculator for Monumenta, see [Deine's Calculator](https://keen-lumiere-df75bd.netlify.app/html/money_calculator.html)  
-[StonkCalc Showcase](https://www.youtube.com/watch?v=pQzBVYwz4UA)
+[StonkCalc Showcase](https://www.youtube.com/watch?v=pQzBVYwz4UA)  
+
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/stonk help` | Prints usage menu |
@@ -79,6 +80,13 @@ Useful for finding out bounty locations without searching through the advancemen
 Command: `/compass <x> <y> <z>`
 Left click a compass to show coordinates to where the compass is pointing to.  
 * Coordinates may not update unless you left-click twice
+
+## MEffects
+Display Monumenta custom effects on your HUD.  
+
+| Command | Usage | Example |
+| `/meffects help` | prints usage menu |
+| `/meffects move <x> <y> <align>` | x is horizontal position, y is vertical position, align is text alignment | `/meffects move 500 150 right` |
 
 # TODO
 * ~~Add whitelist command to GlowHealth (can set custom whitelist in config.json).~~  
