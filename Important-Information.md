@@ -13,8 +13,8 @@ For those who cannot play with the glowing effect, a module to display the healt
 | Command | Usage | Example |
 | --- | --- | --- |
 | `/glowhealth help` | Prints usage menu |
-| `/glowhealth draw toggle <true/false>` | Toggle for the DrawHealth overlay, an alternative to glowing | `/glowhealth draw toggle true` to turn it on
-| `/glowhealth draw move <x> <y> <align>` | Move overlay. `x` and `y` is position in pixels. Align is text alignment. | `/glowhealth draw move 900 150 right` moves overlay to 900 right, 150 down with right-align text
+| `/glowhealth draw toggle <true/false>` | Toggle for the DrawHealth overlay, an alternative to glowing | `/glowhealth draw toggle true` to turn it on |
+| `/glowhealth draw move <x> <y> <align>` | Move overlay. `x` and `y` is position in pixels. Align is text alignment. | `/glowhealth draw move 900 150 right` moves overlay to 900 right, 150 down with right-align text |
 | `/glowhealth preset <preset>` | Set a preset for glowing, persist and raytrace only work on 1.18.2 Fabric for now | `/glowhealth preset default` |
 | `/glowhealth toggle <true/false>` | Toggle entire module on and off via command | `/glowhealth toggle true` |
 | `/glowhealth whitelist \<add/remove\> \<player\>` | Add and remove a player to the whitelist. Case Sensitive | `/glowhealth whitelist add Beatq` |
@@ -23,7 +23,7 @@ For those who cannot play with the glowing effect, a module to display the healt
 | `/glowhealth whitelist toggle <true/false>` | toggle the whitelist on and off | `/glowhealth whitelist toggle true` |
 
 | Presets | Description | Through Walls |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | espGlowing | only players' health with glowing can be seen through walls | yes (for glow) |
 | espLegit | players' health can be seen through walls | no |
 | persistGlowing | one glowing player's health that is trackable through walls | yes (for glow) |
