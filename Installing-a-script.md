@@ -5,7 +5,7 @@ TODO: add images >w<
 https://fabricmc.net/wiki/install  
 https://fabricmc.net/wiki/player:tutorials:install_mcl:windows  
 ### Step 1: Install the latest version JsMacros mod from here and start up Minecraft.
-**WARNING: If you are on 1.16.5, you must use v1.6.6, otherwise you need to update your Java and change the Java Minecraft uses.** [Changing your Runtime Guide](https://www.youtube.com/watch?v=6Gkju1t7rVQ)  
+**WARNING: If you are on 1.16.5, you must use v1.6.6, otherwise you need to update to Java 17 and follow this guide.** [Changing your Runtime Guide](https://www.youtube.com/watch?v=6Gkju1t7rVQ)  
 **It is important for you to startup Minecraft after downloading the mod, otherwise the critical folders would not be present.**  
 https://github.com/wagyourtail/JsMacros/releases/  
 ### Step 2: Download the script archive from here. (Every version should have all scripts included)
